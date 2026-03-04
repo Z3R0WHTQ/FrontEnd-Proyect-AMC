@@ -1,0 +1,43 @@
+.inicio-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e9f0ff;
+}
+
+.inicio-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.inicio-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.inicio-form input {
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.inicio-form button {
+  padding: 0.7rem;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.inicio-form button:hover {
+  background-color: #1e7e34;
+}

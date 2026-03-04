@@ -7,12 +7,12 @@ const Navbar = () => {
         MiLogo
         </div>
         <ul className="navbar-links">
-            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="/">Inicio</a></li>
             <li><a href="#servicio">Servicio</a></li>
             <li><a href="#portafolio">Portafolio</a></li>
             <li><a href="#contacto">Contacto</a></li>
             <li>
-            <a href="#login" className="login-btn">
+            <a href="/registro" className="login-btn">
             Login
             </a>
             </li>
